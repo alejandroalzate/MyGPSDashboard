@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Mi Panel de GPS</string>
+    <string name="getting_location">Obteniendo ubicación...</string>
+    <string name="latitude">Latitud</string>
+    <string name="longitude">Longitud</string>
+    <string name="speed">Velocidad</string>
+    <string name="max_speed">Vel. Máxima</string>
+    <string name="avg_speed">Vel. Media</string>
+    <string name="altitude">Altitud</string>
+    <string name="total_distance">Distancia Total</string>
+    <string name="saved_points">Puntos guardados</string>
+    <string name="center_map">Centrar Mapa</string>
+    <string name="center">Centrar</string>
+    <string name="clear_history">Borrar</string>
+    <string name="language">Idioma</string>
+    <string name="english">Inglés</string>
+    <string name="spanish">Español</string>
+    <string name="start">Iniciar</string>
+    <string name="stop">Detener</string>
+    <string name="tracking_active">Seguimiento Activo</string>
+    <string name="tracking_inactive">Seguimiento Pausado</string>
+    <string name="export_csv">Exportar CSV</string>
+    <string name="export_success">Archivo guardado en Descargas</string>
+    <string name="export_error">Error al exportar archivo</string>
+</resources>

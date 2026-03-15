@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Dashboard Ring -->
+    <path
+        android:pathData="M54,25c-16,0 -29,13 -29,29s13,29 29,29s29,-13 29,-29S70,25 54,25zM54,78c-13.3,0 -24,-10.7 -24,-24s10.7,-24 24,-24s24,10.7 24,24S67.3,78 54,78z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.3"/>
+
+    <!-- GPS Pin Shape -->
+    <path
+        android:pathData="M54,35c-7.7,0 -14,6.3 -14,14c0,10.5 14,24 14,24s14,-13.5 14,-24C68,41.3 61.7,35 54,35zM54,54c-2.8,0 -5,-2.2 -5,-5s2.2,-5 5,-5s5,2.2 5,5S56.8,54 54,54z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="40"
+                android:startY="35"
+                android:endX="68"
+                android:endY="73"
+                android:type="linear">
+                <item android:offset="0" android:color="#FF5722"/>
+                <item android:offset="1" android:color="#FF9800"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Speedometer Needle -->
+    <path
+        android:pathData="M54,54l15,-15"
+        android:strokeWidth="3"
+        android:strokeColor="#03A9F4"
+        android:strokeLineCap="round"/>
+</vector>

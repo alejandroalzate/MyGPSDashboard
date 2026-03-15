@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">My GPS Dashboard</string>
+    <string name="getting_location">Getting location...</string>
+    <string name="latitude">Latitude</string>
+    <string name="longitude">Longitude</string>
+    <string name="speed">Speed</string>
+    <string name="max_speed">Max Speed</string>
+    <string name="avg_speed">Avg Speed</string>
+    <string name="altitude">Altitude</string>
+    <string name="total_distance">Total Distance</string>
+    <string name="saved_points">Saved points</string>
+    <string name="center_map">Center Map</string>
+    <string name="center">Center</string>
+    <string name="clear_history">Clear</string>
+    <string name="language">Language</string>
+    <string name="english">English</string>
+    <string name="spanish">Español</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="tracking_active">Tracking Active</string>
+    <string name="tracking_inactive">Tracking Paused</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="export_success">File saved to Downloads</string>
+    <string name="export_error">Error exporting file</string>
+</resources>
